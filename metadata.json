@@ -1,0 +1,6 @@
+{
+  "name": "BVRITH FAQ Chatbot",
+  "description": "A strict, grounded RAG-powered chatbot with an automated 8-dimension evaluation dashboard for BVRIT Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
